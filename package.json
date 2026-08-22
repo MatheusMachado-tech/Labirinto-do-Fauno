@@ -16,5 +16,13 @@
   "devDependencies": {
     "@types/prompt-sync": "^4.2.3",
     "prompt-sync": "^4.2.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MatheusMachado-tech/Labirinto-do-Fauno.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MatheusMachado-tech/Labirinto-do-Fauno/issues"
+  },
+  "homepage": "https://github.com/MatheusMachado-tech/Labirinto-do-Fauno#readme"
 }
